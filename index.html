@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David's Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="js/app.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen">
+
+    <!-- Header -->
+    
+<header class="bg-slate-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 py-5 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+
+        <div>
+            <h1 class="text-2xl font-bold">David Kugblenu</h1>
+            <p class="text-gray-300">Aspiring Frontend Developer</p>
+        </div>
+
+<nav class="transition duration-300">
+
+    <button
+    id="theme-toggle"
+    type="button"
+    class="text-xl"
+    aria-label="Switch to dark mode">
+    <i class="fa-solid fa-moon"></i>
+</button>
+    <!-- Mobile menu button -->
+    <button
+        id="menu-toggle"
+        type="button"
+        class="md:hidden text-2xl"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-menu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <!-- Navigation links -->
+    <ul id="primary-menu" class="hidden flex-col gap-6 md:flex md:flex-row md:flex-wrap md:justify-center">
+        <li><a href="index.html" class="hover:text-blue-300">Home</a></li>
+        <li><a href="about.html" class="hover:text-blue-300">About</a></li>
+        <li><a href="projects.html" class="hover:text-blue-300">Projects</a></li>
+    </ul>
+
+</nav>
+
+    </div>
+</header>
+
+
+    <!-- Main Content -->
+    
+<main class="max-w-6xl mx-auto px-4 py-10">
+
+    <!-- Welcome Section -->
+    <section id="welcome-section" class="bg-white rounded-xl shadow-md p-6 sm:p-10 text-center">
+
+        <h2 class="text-3xl sm:text-4xl font-bold text-blue-900 mb-5">
+            Welcome to My Portfolio
+        </h2>
+
+        <p class="text-slate-600 leading-relaxed max-w-2xl mx-auto mb-4">
+            Hello! My name is David, and I'm an aspiring
+            frontend developer currently learning at Codetrain.
+        </p>
+
+        <p class="text-slate-600 leading-relaxed max-w-2xl mx-auto mb-8">
+            I enjoy learning how to build websites and turning
+            ideas into real projects using code.
+        </p>
+
+        <a href="projects.html"
+           class="inline-block bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-500 zoom trasnsition duration-300 hover:scale-110 hover:shadow-xl">
+            View My Projects
+        </a>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact-section" class="mt-12 bg-white rounded-xl shadow-md p-6 sm:p-10">
+
+        <h2 class="text-2xl font-bold text-blue-900 mb-3">
+            Contact Me
+        </h2>
+
+        <p class="text-slate-600 mb-6">
+            Have a question or want to work together? Send me a message.
+        </p>
+
+        <form id="contact-form" class="flex flex-col gap-5">
+
+            <div class="flex flex-col gap-2">
+                <label for="fullname" class="font-medium text-slate-700">
+                    Full Name:
+                </label>
+
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    placeholder="Enter your full name"
+                    required
+                    class="border border-slate-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 hover:border-blue-400">
+            </div>
+
+            <div class="flex flex-col gap-2">
+                <label for="email" class="font-medium text-slate-700">
+                    Email Address:
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                    class="border border-slate-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 hover:border-blue-400">
+            </div>
+
+            <div class="flex flex-col gap-2">
+                <label for="message" class="font-medium text-slate-700">
+                    Your Message:
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Write your message here"
+                    required
+                    class="border border-slate-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 hover:border-blue-400">
+                </textarea>
+            </div>
+
+            <button
+                type="submit"
+                class="bg-blue-700 text-white font-semibold p-3 rounded-lg hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-500 sm:w-fit sm:px-8 zoom trasnsition duration-300 hover:scale-105 hover:shadow-xl">
+                Send Message
+            </button>
+
+        </form>
+<p id="form-feedback" class="text-sm font-medium text-blue-700"></p>
+<p id="form-feedback" class="text-green-600 font-medium"></p>
+
+    </section>
+
+</main>
+
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white text-center py-6 mt-10">
+        <p>&copy; 2026 David Kugblenu. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
